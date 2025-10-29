@@ -1,0 +1,333 @@
+.nav-link:hover{
+    
+    
+}
+.hero{
+    
+     width: 100%;
+      height: 585px;
+    
+     
+}
+.image{
+    width: 100%;
+     height: 585px;
+}
+.row{
+    width: 100%;
+    height: 500px;
+    
+    position: absolute;
+    bottom: 50px;
+    left: 10px;
+}
+/* .coloum{
+    position: relative;
+    bottom: 400px;
+    left: 100px;
+    height: 400px;
+} */
+.b1{
+    width: 216px;
+    height: 313px;
+  margin-top: 100px;
+    margin-left: 200px;
+}
+.b2{
+     width: 170px;
+    height: 230px;
+    position: absolute;
+  margin-bottom: 100px;
+    top:170px;
+    left: 410px;
+    
+}
+.i1{
+     width: 100px;
+    height: 80px;
+    position: absolute;
+  margin-bottom: 100px;
+    top:340px;
+    left: 175px;
+    
+}
+.i2{
+       width: 80px;
+    height: 60px;
+    position: absolute;
+  margin-bottom: 100px;
+    top:360px;
+    left: 415px;
+    
+}
+.i3{
+      width: 120px;
+    height: 150px;
+    position: absolute;
+  margin-bottom: 100px;
+    top:270px;
+    left: 515px;
+    
+}
+
+.head1{
+    width: 300px;
+    height: 40px;
+    background-color: white;
+    color: rgba(6, 46, 136, 1);
+    border-radius: 30px;
+    font-weight: bold;
+    text-align: center;
+    align-items: center;
+    margin-top: 30px;
+    padding: 6px;
+    letter-spacing: 2px;
+     box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+     
+    
+}
+.head2{
+color: rgba(6, 46, 136, 1);
+margin-top: 20px;
+
+
+}
+h1{
+font-weight: bolder;
+}
+p{
+    color: rgba(6, 46, 136, 1);
+margin-top: 35px;
+font-size: 16px;
+font-weight: bold;
+letter-spacing: 1px;
+word-spacing: 2px;
+}
+.nav-link:hover{
+    
+    background-color: rgb(6, 22, 61);
+    border-radius: 20px;
+    
+}
+.water-buttons{
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.btn-water-primary,
+.btn-water-secondary{
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  letter-spacing: 1px;
+}
+
+/* Primary button - Gradient + hover animation */
+.btn-water-primary{
+  background: linear-gradient(135deg, #064a8d, #2b6fd6);
+  color: white;
+  box-shadow: 0 4px 15px rgba(6,46,136,0.3);
+}
+.btn-water-primary:hover{
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(6,46,136,0.45);
+}
+
+/* Secondary button - Outline style + hover animation */
+.btn-water-secondary{
+  background: transparent;
+  color: #064a8d;
+  border: 2px solid rgba(6,46,136,0.6);
+  box-shadow: 0 4px 15px rgba(6,46,136,0.15);
+}
+.btn-water-secondary:hover{
+  background: #064a8d;
+  color: white;
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(6,46,136,0.35);
+}
+.navbar .nav-link {
+  color: white;
+  font-weight: 600;
+  margin: 0 8px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.navbar .nav-link:hover {
+  transform: translateY(-5px); 
+  background: rgba(255, 255, 255, 0.15);  
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2); 
+}
+.head2 h1 {
+  font-size: 48px;
+  font-weight: 800;
+  color: rgba(6,46,136,1);
+  background: linear-gradient(90deg, #00bfff, #064a8d, #00bfff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 3s ease infinite;
+  display: inline-block;
+  letter-spacing: 1px;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.head2 p {
+  color: rgba(6, 46, 136, 1);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  line-height: 1.6;
+  margin-top: 25px;
+  padding: 10px 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.head2 p:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+p{
+  width: 500px;
+}
+
+
+/* HEAD1 STYLE */
+.head1{
+    width: 300px;
+    height: 40px;
+    background-color: white;
+    color: rgba(6, 46, 136, 1);
+    border-radius: 30px;
+    font-weight: bold;
+    text-align: center;
+    padding: 6px;
+    letter-spacing: 2px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    opacity:0;
+    transform: translateY(-12px);
+    animation: enterUp 0.6s ease forwards 0.2s;
+}
+
+/* HEAD2 HEADING ANIMATION */
+.head2 h1{
+    font-size: 48px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #00bfff, #064a8d, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 3s ease infinite;
+    display: inline-block;
+    letter-spacing: 1px;
+    opacity:0;
+    transform: translateY(12px);
+    animation: enterUp 0.6s ease forwards 0.5s;
+    margin:0;
+}
+
+/* PARAGRAPH STYLE */
+.head2 p{
+    color: rgba(6, 46, 136, 1);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    line-height: 1.6;
+    margin-top: 25px;
+    padding: 10px 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity:0;
+    transform: translateY(12px);
+    animation: enterUp 0.6s ease forwards 0.9s;
+}
+
+.head2 p:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* BUTTONS CONTAINER */
+.water-buttons{
+    display:flex;
+    gap:20px;
+    margin-top:25px;
+}
+
+/* PRIMARY BUTTON */
+.btn-water-primary{
+    padding:12px 28px;
+    border-radius:50px;
+    font-weight:700;
+    font-size:16px;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    border:none;
+    letter-spacing:1px;
+    background: linear-gradient(135deg, #064a8d, #2b6fd6);
+    color:white;
+    box-shadow:0 4px 15px rgba(6,46,136,0.3);
+    opacity:0;
+    transform:translateY(12px);
+    animation: enterUp 0.6s ease forwards 1.05s;
+}
+
+.btn-water-primary:hover{
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(6,46,136,0.45);
+}
+
+/* SECONDARY BUTTON */
+.btn-water-secondary{
+    padding:12px 28px;
+    border-radius:50px;
+    font-weight:700;
+    font-size:16px;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    border:2px solid rgba(6,46,136,0.6);
+    letter-spacing:1px;
+    background:transparent;
+    color: rgba(6,46,136,1);
+    box-shadow:0 4px 15px rgba(6,46,136,0.15);
+    opacity:0;
+    transform:translateY(12px);
+    animation: enterUp 0.6s ease forwards 1.22s;
+}
+
+.btn-water-secondary:hover{
+    background:#064a8d;
+    color:white;
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(6,46,136,0.35);
+}
+
+/* GENERAL ANIMATION KEYFRAMES */
+@keyframes enterUp{
+    0%{opacity:0; transform:translateY(12px);}
+    100%{opacity:1; transform:translateY(0);}
+}
+
+/* GRADIENT ANIMATION FOR HEADING */
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
